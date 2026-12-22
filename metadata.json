@@ -1,0 +1,6 @@
+{
+  "name": "JARA Christmas Post Studio",
+  "description": "Recreate and export JARA's branded 1080 × 1080 px Christmas Instagram post with mobile feed preview and ready-to-use copy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

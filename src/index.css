@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-script: "Sacramento", cursive;
+  --font-arabic: "IBM Plex Sans Arabic", "Plus Jakarta Sans", sans-serif;
+  --color-jara-blue: #006BFF;
+  --color-jara-violet: #5B4CF5;
+  --color-jara-indigo: #1E1B4B;
+  --color-jara-navy: #0B1A2B;
+  --color-jara-slate: #476788;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  button,
+  a,
+  input,
+  textarea {
+    &:focus-visible {
+      outline: 2px solid #006BFF;
+      outline-offset: 2px;
+    }
+  }
+}
